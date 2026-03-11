@@ -1,0 +1,46 @@
+console.log("MyOFT address:", MyOFT.target);
+const MyOFT = await ethers.getContract("MyOFT");
+.exit
+console.log("Success! Balance:", ethers.utils.formatEther(await myoft.balanceOf(signer.address)));
+await tx.wait();
+const tx = await myoft.mint(signer.address, amount);
+const amount = ethers.utils.parseEther("100");
+console.log("You:", signer.address);
+console.log("Owner:", await myoft.owner());
+const [signer] = await ethers.getSigners();
+const myoft = await ethers.getContractAt("MyOFT", deployment.address);
+const deployment = await deployments.get("MyOFT");
+await tx.wait();
+});	gasLimit: 500000const tx = await myoft.mint(signer.address, amount, {
+const amount = ethers.utils.parseEther("1000");
+const [signer] = await ethers.getSigners();
+const myoft = await ethers.getContractAt("MyOFT", deployment.address);
+const deployment = await deployments.get("MyOFT");
+const tx = await myoft.mint(signer.address, amount);
+const amount = ethers.utils.parseEther("1000");
+const [signer] = await ethers.getSigners();
+const myoft = await ethers.getContractAt("MyOFT", deployment.address);
+const deployment = await deployments.get("MyOFT");
+console.log("Contract has code:", code.length > 2);
+const code = await ethers.provider.getCode(myoft.address);
+console.log("Match?", (await myoft.owner()) === signer.address);
+console.log("You:", signer.address);
+console.log("Owner:", await myoft.owner());
+console.log("Contract:", myoft.address);
+const [signer] = await ethers.getSigners();
+const myoft = await ethers.getContractAt("MyOFT", deployment.address);
+const deployment = await deployments.get("MyOFT");
+MyOFT.mint("0x05ac39ad8DC08A4a80cAe44c0Cb943C950F86996", amount);
+const amount = ethers.utils.parseUnits("100", 18);
+const MyOFT = await ethers.getContractAt("MyOFT", "0x6E5fe04A57332A05bdDFad903CB2ec7E74bF0d1d");
+const tx = await myoft.mint(signer.address, amount);
+const amount = ethers.utils.parseEther("1000");
+const [signer] = await ethers.getSigners();
+const myoft = await ethers.getContractAt("MyOFT", deployment.address);
+const deployment = await deployments.get("MyOFT");
+ethers.version
+const [signer] = await ethers.getSigners();
+const myoft = await ethers.getContractAt("MyOFT", deployment.address);
+const deployment = await deployments.get("MyOFT");
+const amount = ethers.utils.parseUnits("100", 18);
+const MyOFT = await ethers.getContractAt("MyOFT", "0x6E5fe04A57332A05bdDFad903CB2ec7E74bF0d1d");
